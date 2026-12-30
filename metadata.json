@@ -1,0 +1,6 @@
+{
+  "name": "PY Operations",
+  "description": "Teaching demo of a simulated fare collection operations dashboard for the MRT Putrajaya Line with 36 stations, Room storage, charts, faults, filters, and hand-checkable raw records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

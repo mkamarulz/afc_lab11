@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">PY Operations</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_notes">Operating notes</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_clear_filters">Clear filters</string>
+    <string name="cd_sort_direction">Toggle sort direction</string>
+    <string name="label_simulated">Simulated data</string>
+    <string name="label_demo_fare">Demo fare, not official</string>
+    <string name="fare_formula_summary">RM1.20 base + RM0.15 per station travelled (capped at RM6.00) · demo fare, not official</string>
+    <string name="revenue_rule_summary">Revenue is counted at the exit station using integer sen.</string>
+</resources>
